@@ -95,7 +95,7 @@ Side paths (mid-draft research, targeted continuity repair) are allowed only if 
 The production target structure is:
 
 ```text
-novel-scifi/   (or any book project rooted on this framework)
+Novel-sci-fi/   (or any book project rooted on this framework)
 ├── AGENTS.md
 ├── README.md
 ├── PROJECT.md

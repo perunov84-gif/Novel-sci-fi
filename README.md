@@ -1,4 +1,8 @@
-# AI Book Framework
+# Novel-sci-fi
+
+Рабочий репозиторий романа «Иль Ноа: временный детектив». Замысел описан в [брифе книги](book/BOOK_BRIEF.md).
+
+## AI Book Framework
 
 A production-grade operating system for writing novels with AI inside [Cursor](https://cursor.com) IDE.
 
